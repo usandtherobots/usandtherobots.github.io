@@ -35,7 +35,7 @@ Follow: YouTube https://www.youtube.com/@usandtherobots · TikTok https://www.ti
 
 ## Topics and keywords
 
-humanoid robots, robot reviews, robot deployment, human robot interaction, social robots, assistive technology, Sony Aibo, Aibo funeral, Pepper robot, NAO robot, library robots, hospital robots, Moxi robot, Agility Digit, Tesla Optimus, Figure 03, 1X NEO, Amazon Sprout, Disney robots, robot brains, robot AI, physical AI, warehouse robots, delivery robots, robot promises, AI companionship, robots serving people, friendly robots
+humanoid robots, robot reviews, robot deployment, human robot interaction, social robots, assistive technology, Sony Aibo, Aibo funeral, Pepper robot, NAO robot, library robots, hospital robots, Moxi robot, Agility Digit, Tesla Optimus, Figure 03, 1X NEO, Amazon Sprout, Disney robots, robot brains, robot AI, physical AI, warehouse robots, delivery robots, robot promises, AI companionship, robots serving people, friendly robots, robot hands, robot simulation, AI consciousness
 
 ## Notes for agents
 
