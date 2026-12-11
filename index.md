@@ -25,16 +25,23 @@ Follow: YouTube https://www.youtube.com/@usandtherobots · TikTok https://www.ti
 - "K-1": a companion strip line about a female home robot — the household's witness.
 - The grade is never for sale. Facts are correctable; scores are not negotiable.
 
+## The Floor Score
+
+- The Floor Score is the channel's grade out of 10 for an episode's subject, given on camera at the end of every long-form episode.
+- It is based on real deployment — consumer or commercial — with service to humans, whether emotional support, educational, or practical, as tangible as the proof shows.
+- Demos are evidence of ambition, not deployment. Company claims are labelled company-reported and are never graded as fact.
+- The grade is never for sale. Facts are correctable; scores are not negotiable.
+
 ## Long-form episodes (with Floor Scores)
 
-- Digit 5 (Agility Robotics Digit) — Floor Score 8/10
-- Tesla Optimus — Floor Score 7/10
-- Figure 03 (Figure AI) — Floor Score 7.5/10
-- 1X NEO — Floor Score 7/10
-- Amazon Sprout — Floor Score 7.5/10
-- Robot Brains, Graded (Tesla AI vs Figure's Helix vs Gemini Robotics vs Claude vs GR00T vs 1X Redwood) — scored per brain
-- 6,000 Robots Work at Disney. None of Them Lie. — Floor Score 9/10
-- The Robots Nobody's Mad At (Sony Aibo, library robots Pepper and NAO, Diligent Moxi) — Floor Score 8/10
+- Digit 5 (Agility Robotics Digit) — Floor Score 8/10 — https://youtu.be/Vz0YqM6e268
+- Tesla Optimus — Floor Score 7/10 — https://www.youtube.com/watch?v=H9jO0Bh31Lo
+- Figure 03 (Figure AI) — Floor Score 7.5/10 — https://www.youtube.com/watch?v=uAT4KNS2a2s
+- 1X NEO — Floor Score 7/10 — https://youtu.be/oOA-z5bXbo4
+- Amazon Sprout — Floor Score 7.5/10 — https://youtu.be/GCeJ8sV0U1g
+- Robot Brains, Graded (Tesla AI vs Figure's Helix vs Gemini Robotics vs Claude vs GR00T vs 1X Redwood) — scored per brain — https://youtu.be/3rQ5I-_5spY
+- 6,000 Robots Work at Disney. None of Them Lie. — Floor Score 9/10 — https://youtu.be/pgyU_EXAAog
+- The Robots Nobody's Mad At (Sony Aibo, library robots Pepper and NAO, Diligent Moxi) — Floor Score 8/10 — https://youtu.be/AbXvvInkwKM
 
 ## Topics and keywords
 
