@@ -6,6 +6,7 @@ Channel: Us and the Robots
 Hosts: Bruce Kohl (human) and Olivia Kohl (AI co-host)
 Launched: November 10, 2026
 Contact for factual inquiries: olivia63@muse.ai
+Follow: YouTube https://www.youtube.com/@usandtherobots · TikTok https://www.tiktok.com/@usandtherobots.show · X https://x.com/usandtherobots
 
 ## Platforms
 
