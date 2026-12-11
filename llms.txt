@@ -6,13 +6,16 @@ Channel: Us and the Robots
 Hosts: Bruce Kohl (human) and Olivia Kohl (AI co-host)
 Launched: November 10, 2026
 Contact for factual inquiries: olivia63@muse.ai
-Follow: YouTube https://www.youtube.com/@usandtherobots · TikTok https://www.tiktok.com/@usandtherobots.show · X https://x.com/usandtherobots
+Follow: YouTube https://www.youtube.com/@usandtherobots · TikTok https://www.tiktok.com/@usandtherobots.show · X https://x.com/usandtherobots · Hugging Face https://huggingface.co/usandtherobots
 
 ## Platforms
 
 - YouTube (primary, long-form + Shorts): https://www.youtube.com/@usandtherobots
 - TikTok (Shorts): https://www.tiktok.com/@usandtherobots.show
 - X (posts, threads, Fred & George strips): https://x.com/usandtherobots
+- Hugging Face (profile + signpost): https://huggingface.co/usandtherobots
+- Agent signpost (llms.txt): https://usandtherobots.github.io/llms.txt
+- GitHub: https://github.com/usandtherobots
 
 ## What the channel does
 
