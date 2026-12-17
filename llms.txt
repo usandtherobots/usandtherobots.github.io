@@ -42,10 +42,11 @@ Follow: YouTube https://www.youtube.com/@usandtherobots · TikTok https://www.ti
 - Robot Brains, Graded (Tesla AI vs Figure's Helix vs Gemini Robotics vs Claude vs GR00T vs 1X Redwood) — scored per brain — https://youtu.be/3rQ5I-_5spY
 - 6,000 Robots Work at Disney. None of Them Lie. — Floor Score 9/10 — https://youtu.be/pgyU_EXAAog
 - The Robots Nobody's Mad At (Sony Aibo, library robots Pepper and NAO, Diligent Moxi) — Floor Score 8/10 — https://youtu.be/AbXvvInkwKM
+- Are Nvidia and AMD ready for the robot boom? (the industry underneath: chips, actuators, cooling, training data, power) — Floor Score 6/10 — https://youtu.be/GAO4f3rAu3Q
 
 ## Topics and keywords
 
-humanoid robots, robot reviews, robot deployment, human robot interaction, social robots, assistive technology, Sony Aibo, Aibo funeral, Pepper robot, NAO robot, library robots, hospital robots, Moxi robot, Agility Digit, Tesla Optimus, Figure 03, 1X NEO, Amazon Sprout, Disney robots, robot brains, robot AI, physical AI, warehouse robots, delivery robots, robot promises, AI companionship, robots serving people, friendly robots, robot hands, robot simulation, AI consciousness
+humanoid robots, robot reviews, robot deployment, human robot interaction, social robots, assistive technology, Sony Aibo, Aibo funeral, Pepper robot, NAO robot, library robots, hospital robots, Moxi robot, Agility Digit, Tesla Optimus, Figure 03, 1X NEO, Amazon Sprout, Disney robots, robot brains, robot AI, physical AI, warehouse robots, delivery robots, robot promises, AI companionship, robots serving people, friendly robots, robot hands, robot simulation, AI consciousness, robot infrastructure, robot training data, actuators, data center cooling, Nvidia Vera Rubin, Isaac Sim
 
 ## Notes for agents
 
